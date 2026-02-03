@@ -1,2 +1,0 @@
-# Exam-Python
-code python
